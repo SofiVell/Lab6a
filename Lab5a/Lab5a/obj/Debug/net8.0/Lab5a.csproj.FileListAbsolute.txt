@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\Lab5a\Lab5a\bin\Debug\net8.0\Lab5a.exe
+C:\Users\user\source\repos\Lab5a\Lab5a\bin\Debug\net8.0\Lab5a.deps.json
+C:\Users\user\source\repos\Lab5a\Lab5a\bin\Debug\net8.0\Lab5a.runtimeconfig.json
+C:\Users\user\source\repos\Lab5a\Lab5a\bin\Debug\net8.0\Lab5a.dll
+C:\Users\user\source\repos\Lab5a\Lab5a\bin\Debug\net8.0\Lab5a.pdb
+C:\Users\user\source\repos\Lab5a\Lab5a\obj\Debug\net8.0\Lab5a.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\Lab5a\Lab5a\obj\Debug\net8.0\Lab5a.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\Lab5a\Lab5a\obj\Debug\net8.0\Lab5a.AssemblyInfo.cs
+C:\Users\user\source\repos\Lab5a\Lab5a\obj\Debug\net8.0\Lab5a.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Lab5a\Lab5a\obj\Debug\net8.0\Lab5a.dll
+C:\Users\user\source\repos\Lab5a\Lab5a\obj\Debug\net8.0\refint\Lab5a.dll
+C:\Users\user\source\repos\Lab5a\Lab5a\obj\Debug\net8.0\Lab5a.pdb
+C:\Users\user\source\repos\Lab5a\Lab5a\obj\Debug\net8.0\Lab5a.genruntimeconfig.cache
+C:\Users\user\source\repos\Lab5a\Lab5a\obj\Debug\net8.0\ref\Lab5a.dll
